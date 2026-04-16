@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>新滉建設 採用LP | 個室寮あり、食事あり、未経験OK</title>
+  <meta name="description" content="大阪で現場作業スタッフを募集。個室寮あり、食事あり、Wi-Fiあり、サウナあり。未経験OK、すぐ働きたい人はLINEから相談受付中。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #12100d;
+      --bg-soft: #1b1713;
+      --panel: rgba(255,255,255,.05);
+      --panel-strong: rgba(255,255,255,.08);
+      --line: rgba(255,255,255,.12);
+      --text: #f5f0e8;
+      --muted: #cdbfae;
+      --accent: #ef8d22;
+      --accent-2: #ffb45b;
+      --green: #1ac24e;
+      --danger: #ff6b4a;
+      --shadow: 0 24px 70px rgba(0,0,0,.32);
+      --radius: 26px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Zen Kaku Gothic New", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 0%, rgba(239,141,34,.18), transparent 28%),
+        radial-gradient(circle at 85% 15%, rgba(255,180,91,.12), transparent 24%),
+        linear-gradient(180deg, #12100d 0%, #17130f 42%, #100d0a 100%);
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .08;
+      background-image:
+        linear-gradient(rgba(255,255,255,.25) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.2) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mix-blend-mode: overlay;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(14,11,8,.78);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(239,141,34,.24), rgba(255,255,255,.06));
+      border: 1px solid rgba(255,255,255,.12);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.04);
+      font-family: "Zen Old Mincho", serif;
+      font-weight: 900;
+      color: var(--accent-2);
+    }
+    .brand-copy strong { display: block; font-size: .98rem; }
+    .brand-copy span { display: block; color: var(--muted); font-size: .78rem; }
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 50px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      font-weight: 800;
+      transition: transform .18s ease, opacity .18s ease, background .18s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, #1ed251, #15a93f);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: var(--shadow);
+    }
+    .btn-secondary { background: rgba(255,255,255,.05); }
+    .hero {
+      padding: 34px 0 64px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr .92fr;
+      gap: 26px;
+      align-items: stretch;
+    }
+    .hero-copy,
+    .hero-visual,
+    .panel,
+    .photo,
+    .condition,
+    .voice,
+    .flow-step,
+    .faq-item {
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      box-shadow: var(--shadow);
+    }
+    .hero-copy {
+      position: relative;
+      border-radius: 34px;
+      padding: 34px;
+      overflow: hidden;
+    }
+    .hero-copy::after {
+      content: "SHINKOU";
+      position: absolute;
+      right: -10px;
+      bottom: -26px;
+      font-family: "Zen Old Mincho", serif;
+      font-size: clamp(4rem, 10vw, 8rem);
+      color: rgba(255,255,255,.04);
+      letter-spacing: .08em;
+      pointer-events: none;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(239,141,34,.3);
+      background: rgba(239,141,34,.12);
+      color: #ffdcb1;
+      font-weight: 700;
+      font-size: .88rem;
+    }
+    h1, h2, h3 { margin: 0; }
+    h1 {
+      font-family: "Zen Old Mincho", serif;
+      font-size: clamp(2.4rem, 5.8vw, 4.8rem);
+      line-height: 1.15;
+      letter-spacing: .03em;
+      margin-bottom: 16px;
+      max-width: 11ch;
+    }
+    .lead {
+      font-size: 1.04rem;
+      line-height: 1.95;
+      color: #efe6d8;
+      max-width: 40rem;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 22px 0 0;
+    }
+    .chip {
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid var(--line);
+      color: #f8efe3;
+      font-weight: 700;
+      font-size: .92rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+    .small-note {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: .9rem;
+      line-height: 1.8;
+    }
+    .hero-visual {
+      border-radius: 34px;
+      overflow: hidden;
+      display: grid;
+      grid-template-rows: 1.2fr .8fr;
+      gap: 0;
+    }
+    .hero-main {
+      position: relative;
+      min-height: 320px;
+      overflow: hidden;
+    }
+    .hero-main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-tag {
+      position: absolute;
+      left: 18px;
+      bottom: 18px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(0,0,0,.56);
+      border: 1px solid rgba(255,255,255,.14);
+      font-weight: 700;
+      font-size: .92rem;
+    }
+    .hero-bottom {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--line);
+    }
+    .hero-metric {
+      padding: 20px 18px;
+      background: rgba(20,17,14,.96);
+    }
+    .hero-metric strong {
+      display: block;
+      font-size: 1.34rem;
+      color: var(--accent-2);
+      margin-bottom: 4px;
+    }
+    .hero-metric span {
+      color: var(--muted);
+      font-size: .88rem;
+      line-height: 1.6;
+    }
+    .section { padding: 78px 0; }
+    .section-head {
+      display: grid;
+      grid-template-columns: .72fr 1.28fr;
+      gap: 22px;
+      align-items: end;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      color: var(--accent-2);
+      font-weight: 900;
+      letter-spacing: .18em;
+      font-size: .84rem;
+    }
+    .section-title {
+      font-family: "Zen Old Mincho", serif;
+      font-size: clamp(1.8rem, 4vw, 3.2rem);
+      line-height: 1.3;
+    }
+    .section-copy {
+      color: var(--muted);
+      line-height: 1.95;
+      max-width: 48rem;
+    }
+    .three-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .panel {
+      border-radius: var(--radius);
+      padding: 24px;
+      min-height: 220px;
+      position: relative;
+      overflow: hidden;
+    }
+    .panel-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      margin-bottom: 16px;
+      background: rgba(239,141,34,.14);
+      border: 1px solid rgba(239,141,34,.22);
+      color: var(--accent-2);
+      font-weight: 900;
+    }
+    .panel h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+    .panel p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.85;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: 1.06fr .94fr;
+      gap: 16px;
+    }
+    .gallery-stack {
+      display: grid;
+      gap: 16px;
+    }
+    .photo {
+      border-radius: var(--radius);
+      overflow: hidden;
+      position: relative;
+      min-height: 220px;
+    }
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .photo figcaption {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      max-width: calc(100% - 32px);
+      padding: 10px 14px;
+      border-radius: 18px;
+      background: rgba(0,0,0,.58);
+      border: 1px solid rgba(255,255,255,.14);
+      font-weight: 700;
+      line-height: 1.5;
+    }
+    .conditions {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .condition {
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .condition h3 {
+      margin-bottom: 14px;
+      font-size: 1.18rem;
+    }
+    .condition ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 12px;
+    }
+    .condition li {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 12px;
+      align-items: start;
+      line-height: 1.8;
+      color: #f4ecde;
+    }
+    .condition li span {
+      color: var(--muted);
+      font-size: .92rem;
+      font-weight: 700;
+    }
+    .voices {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .voice {
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .voice strong {
+      display: block;
+      margin-bottom: 12px;
+      color: var(--accent-2);
+    }
+    .voice p {
+      margin: 0;
+      line-height: 1.9;
+      color: #f2eadd;
+    }
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .flow-step {
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .flow-step em {
+      display: inline-block;
+      margin-bottom: 10px;
+      color: var(--accent-2);
+      font-style: normal;
+      font-weight: 900;
+      letter-spacing: .08em;
+      font-size: .82rem;
+    }
+    .flow-step h3 {
+      margin-bottom: 10px;
+      font-size: 1.12rem;
+    }
+    .flow-step p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+    .faq {
+      display: grid;
+      gap: 14px;
+    }
+    .faq-item {
+      border-radius: 22px;
+      padding: 22px;
+    }
+    .faq-item strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+    .faq-item p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.85;
+    }
+    .cta-band {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 18px;
+      align-items: center;
+      padding: 30px;
+      border-radius: 32px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: linear-gradient(135deg, rgba(239,141,34,.18), rgba(255,255,255,.04));
+      box-shadow: var(--shadow);
+    }
+    .cta-band h2 {
+      font-family: "Zen Old Mincho", serif;
+      font-size: clamp(1.7rem, 3vw, 2.7rem);
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+    .cta-band p {
+      margin: 0;
+      color: #f0e5d7;
+      line-height: 1.9;
+    }
+    .cta-side {
+      display: grid;
+      gap: 12px;
+      justify-items: stretch;
+    }
+    .footer {
+      padding: 36px 0 96px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    .footer small { line-height: 1.8; display: block; }
+    .floating {
+      position: fixed;
+      right: 14px;
+      bottom: 14px;
+      z-index: 120;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .floating a {
+      min-width: 220px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+    .floating .line { background: #19c54d; color: #fff; }
+    .floating .more { background: rgba(255,255,255,.96); color: #111; }
+    @media (max-width: 1020px) {
+      .hero-grid,
+      .section-head,
+      .gallery,
+      .cta-band,
+      .conditions,
+      .flow,
+      .voices,
+      .three-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-visual { min-height: auto; }
+    }
+    @media (max-width: 720px) {
+      .wrap { width: min(100% - 24px, 1180px); }
+      .topbar-inner { align-items: flex-start; flex-direction: column; }
+      .top-actions { width: 100%; justify-content: stretch; }
+      .top-actions .btn { flex: 1; }
+      .hero-copy, .panel, .condition, .voice, .flow-step, .faq-item, .cta-band { padding: 20px; }
+      .hero-bottom { grid-template-columns: 1fr; }
+      .condition li { grid-template-columns: 1fr; gap: 2px; }
+      .floating { left: 12px; right: 12px; }
+      .floating a { min-width: 0; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">新滉</div>
+        <div class="brand-copy">
+          <strong>新滉建設株式会社</strong>
+          <span>大阪で現場作業スタッフ募集</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <a class="btn btn-secondary" href="#conditions">募集条件を見る</a>
+        <a class="btn btn-primary" href="https://lin.ee/DrPwr7t" target="_blank" rel="noopener noreferrer">LINEで相談する</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">住む場所も、働く場所も、まとめて決めたい人へ</div>
+          <h1>個室寮あり。<br>食事あり。<br>未経験からでも、始めやすい。</h1>
+          <p class="lead">
+            新滉建設は、大阪を中心に現場作業スタッフを募集しています。<br>
+            仕事だけじゃなく、住む場所や生活面までまとめて整えやすいのが強みです。<br>
+            個室寮、食事、Wi-Fi、サウナあり。まずはLINEで、働き方や入寮の相談からでも大丈夫です。
+          </p>
+          <div class="chips">
+            <div class="chip">日給11,000円〜</div>
+            <div class="chip">未経験OK</div>
+            <div class="chip">即入寮相談OK</div>
+            <div class="chip">個室寮あり</div>
+            <div class="chip">食事あり</div>
+            <div class="chip">Wi-Fiあり</div>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://lin.ee/DrPwr7t" target="_blank" rel="noopener noreferrer">LINEで応募・相談する</a>
+            <a class="btn btn-secondary" href="#gallery">寮と雰囲気を見る</a>
+          </div>
+          <p class="small-note">
+            いきなり応募でなくても大丈夫です。<br>
+            「寮のことだけ聞きたい」「すぐ入れるか知りたい」みたいな相談からでも受け付けています。
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-main">
+            <img src="assets/team_latest.png" alt="新滉建設の最新の集合写真" />
+            <div class="hero-tag">いまの雰囲気が伝わる、最新の集合写真</div>
+          </div>
+          <div class="hero-bottom">
+            <div class="hero-metric">
+              <strong>個室寮</strong>
+              <span>生活の土台を整えながら、仕事を始めやすい環境。</span>
+            </div>
+            <div class="hero-metric">
+              <strong>食事あり</strong>
+              <span>働くだけじゃなく、日々の暮らしまで考えたサポート。</span>
+            </div>
+            <div class="hero-metric">
+              <strong>LINE相談</strong>
+              <span>応募前の質問、入寮の相談、働き方の確認も気軽に。</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">REASON</div>
+            <h2 class="section-title">仕事探しでしんどいところを、まとめて軽くする。</h2>
+          </div>
+          <p class="section-copy">
+            「働きたいけど、住む場所もいる」「未経験やけど大丈夫かな」「人間関係が不安」。
+            そういう悩みを減らしやすいように、仕事だけじゃなく生活面や職場の空気も含めて整えているのが新滉建設の強みです。
+          </p>
+        </div>
+        <div class="three-grid">
+          <article class="panel">
+            <div class="panel-num">01</div>
+            <h3>個室寮があるから、スタートが切りやすい</h3>
+            <p>
+              住む場所を別で探さなくても、仕事と一緒に相談しやすい。<br>
+              家具や生活環境を一気に整えたい人に向いています。
+            </p>
+          </article>
+          <article class="panel">
+            <div class="panel-num">02</div>
+            <h3>食事、Wi-Fi、生活動線まで現実的</h3>
+            <p>
+              生活コストや手間を減らしながら働ける環境づくり。<br>
+              仕事終わりの暮らしまでちゃんと想像しやすいのが大事です。
+            </p>
+          </article>
+          <article class="panel">
+            <div class="panel-num">03</div>
+            <h3>最新の雰囲気を見せる。盛りすぎない</h3>
+            <p>
+              古い集合写真は使わず、いまの空気感が伝わる素材だけで構成。<br>
+              実際に入った時のギャップを減らす方を優先しています。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">LIFE & WORK</div>
+            <h2 class="section-title">写真で見る、新滉建設の働き方と暮らし。</h2>
+          </div>
+          <p class="section-copy">
+            現場だけ良く見せてもあかんし、寮だけ良く見せてもあかん。<br>
+            実際に気になるのは「どんな仕事で、どんな暮らしになるか」。その両方が伝わるようにまとめています。
+          </p>
+        </div>
+
+        <div class="gallery">
+          <figure class="photo" style="min-height: 520px;">
+            <img src="assets/work.jpg" alt="現場で作業するスタッフ" />
+            <figcaption>現場の仕事は、手を動かして覚えていける。未経験からでも入りやすい。</figcaption>
+          </figure>
+          <div class="gallery-stack">
+            <figure class="photo" style="min-height: 250px;">
+              <img src="assets/room.jpg" alt="個室寮の室内" />
+              <figcaption>個室寮あり。まず生活を安定させたい人にも向いています。</figcaption>
+            </figure>
+            <figure class="photo" style="min-height: 250px;">
+              <img src="assets/hero_sauna.jpg" alt="サウナ設備" />
+              <figcaption>仕事終わりに切り替えやすい、サウナのある環境。</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="gallery" style="margin-top: 16px;">
+          <div class="gallery-stack">
+            <figure class="photo" style="min-height: 250px;">
+              <img src="assets/meal.jpg" alt="食事の写真" />
+              <figcaption>食事あり。働くうえで毎日の生活を支える部分も大事にしています。</figcaption>
+            </figure>
+            <figure class="photo" style="min-height: 250px;">
+              <img src="assets/building.jpg" alt="会社の外観" />
+              <figcaption>まずは見学や相談からでもOK。働き方の確認だけでも大丈夫です。</figcaption>
+            </figure>
+          </div>
+          <figure class="photo" style="min-height: 520px;">
+            <img src="assets/team_latest.png" alt="新滉建設の最新集合写真" />
+            <figcaption>今のメンバーの空気感が伝わる、最新の集合写真を使っています。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="conditions">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">CONDITION</div>
+            <h2 class="section-title">募集条件と、入る前に気になるところ。</h2>
+          </div>
+          <p class="section-copy">
+            条件は、できるだけ分かりやすく。<br>
+            気になるところはLINEで個別に確認してもらえたら大丈夫です。
+          </p>
+        </div>
+
+        <div class="conditions">
+          <article class="condition">
+            <h3>募集内容</h3>
+            <ul>
+              <li><span>職種</span><div>現場作業スタッフ</div></li>
+              <li><span>勤務地</span><div>大阪を中心とした各現場</div></li>
+              <li><span>給与</span><div>日給11,000円〜</div></li>
+              <li><span>応募条件</span><div>未経験OK、経験者も歓迎</div></li>
+              <li><span>相談方法</span><div>LINEで質問、応募、見学相談OK</div></li>
+            </ul>
+          </article>
+          <article class="condition">
+            <h3>寮・生活面</h3>
+            <ul>
+              <li><span>寮</span><div>個室寮あり</div></li>
+              <li><span>設備</span><div>Wi-Fi、生活に必要な環境あり</div></li>
+              <li><span>食事</span><div>食事あり</div></li>
+              <li><span>寮費</span><div>長期 3,300円/日、短期 3,800円/日（食費・光熱費込み）</div></li>
+              <li><span>入寮</span><div>即入寮の相談OK</div></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">VOICE</div>
+            <h2 class="section-title">このLPで最初に伝えたいこと。</h2>
+          </div>
+          <p class="section-copy">
+            広告から来た人は、まず「自分に合うかどうか」を見ます。<br>
+            だから、盛ったコピーよりも、仕事と生活のイメージがつく情報を優先しています。
+          </p>
+        </div>
+        <div class="voices">
+          <article class="voice">
+            <strong>住む場所も一緒に決めたい人へ</strong>
+            <p>仕事だけ決まっても、住む場所が決まらんとしんどい。個室寮ありの導線は、そこを一気に進めやすくするためです。</p>
+          </article>
+          <article class="voice">
+            <strong>未経験でも入りやすいか気になる人へ</strong>
+            <p>最初から完璧を求めるより、まず働き始められるかどうかが大事。未経験OKで相談しやすい導線を用意しています。</p>
+          </article>
+          <article class="voice">
+            <strong>職場の雰囲気をちゃんと見たい人へ</strong>
+            <p>古い集合写真やズレた素材は使わず、今の空気感が伝わる写真だけで見せています。人間が見て違和感ないことを優先しています。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">FLOW</div>
+            <h2 class="section-title">応募までの流れは、できるだけシンプルに。</h2>
+          </div>
+          <p class="section-copy">
+            いきなり重い応募フォームより、まず相談しやすいほうが反応は取りやすいです。<br>
+            LPを見て、LINEで連絡して、条件を確認してから進む。この流れにしています。
+          </p>
+        </div>
+        <div class="flow">
+          <article class="flow-step">
+            <em>STEP 01</em>
+            <h3>LPを見る</h3>
+            <p>仕事内容、寮、食事、雰囲気をざっくり確認。</p>
+          </article>
+          <article class="flow-step">
+            <em>STEP 02</em>
+            <h3>LINEで相談</h3>
+            <p>応募前に質問だけでもOK。寮や勤務開始時期の確認もできます。</p>
+          </article>
+          <article class="flow-step">
+            <em>STEP 03</em>
+            <h3>条件をすり合わせ</h3>
+            <p>働き方や入寮希望など、必要な条件をすり合わせます。</p>
+          </article>
+          <article class="flow-step">
+            <em>STEP 04</em>
+            <h3>見学・面談・スタート</h3>
+            <p>状況に応じて進め方を決めます。急ぎの相談も歓迎です。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">FAQ</div>
+            <h2 class="section-title">よく聞かれそうなことを先にまとめました。</h2>
+          </div>
+          <p class="section-copy">
+            細かいことはLINEで聞いてもらえたら大丈夫です。ここでは一番気にされやすいところだけ先に載せています。
+          </p>
+        </div>
+        <div class="faq">
+          <article class="faq-item">
+            <strong>未経験でも応募できますか？</strong>
+            <p>できます。まずは働き方や不安な点をLINEで相談してください。経験者の方も歓迎です。</p>
+          </article>
+          <article class="faq-item">
+            <strong>すぐ入寮できますか？</strong>
+            <p>状況によりますが、即入寮の相談は可能です。希望時期をLINEで送ってもらえれば案内しやすいです。</p>
+          </article>
+          <article class="faq-item">
+            <strong>寮費はどれくらいですか？</strong>
+            <p>長期は3,300円/日、短期は3,800円/日です。食費・光熱費込みです。最新条件はLINEで確認してください。</p>
+          </article>
+          <article class="faq-item">
+            <strong>いきなり応募じゃなくても大丈夫ですか？</strong>
+            <p>大丈夫です。仕事内容の確認、寮のこと、働き始める時期の相談だけでもOKです。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2>まずは、LINEで聞きたいことだけ送ってください。</h2>
+            <p>
+              応募するか迷っていても大丈夫です。<br>
+              「寮の空きある？」「いつから入れる？」「未経験でもいける？」みたいな感じで気軽に送ってください。
+            </p>
+          </div>
+          <div class="cta-side">
+            <a class="btn btn-primary" href="https://lin.ee/DrPwr7t" target="_blank" rel="noopener noreferrer">LINEで相談する</a>
+            <a class="btn btn-secondary" href="#conditions">募集条件をもう一度見る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <small>
+        新滉建設株式会社 / 採用LP<br>
+        掲載内容は作成時点の情報です。最新の募集状況、勤務条件、入寮可否はLINEで確認してください。
+      </small>
+    </div>
+  </footer>
+
+  <div class="floating">
+    <a class="btn line" href="https://lin.ee/DrPwr7t" target="_blank" rel="noopener noreferrer">LINEで相談する</a>
+    <a class="btn more" href="#gallery">写真を見る</a>
+  </div>
+</body>
+</html>
