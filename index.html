@@ -848,5 +848,30 @@
     <a class="btn line" href="https://lin.ee/DrPwr7t" target="_blank" rel="noopener noreferrer">LINEで相談する</a>
     <a class="btn more" href="#gallery">写真を見る</a>
   </div>
+
+  <!-- 広告経路トラッキング: ?ad=X を全LINEリンクに伝搬 -->
+  <script>
+    (function() {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var ad = params.get('ad');
+        if (!ad) {
+          var stored = sessionStorage.getItem('shinkou_ad');
+          if (stored) ad = stored;
+        }
+        if (ad) {
+          sessionStorage.setItem('shinkou_ad', ad);
+          var links = document.querySelectorAll('a[href*="lin.ee"]');
+          links.forEach(function(a) {
+            var href = a.getAttribute('href');
+            var sep = href.indexOf('?') >= 0 ? '&' : '?';
+            a.setAttribute('href', href + sep + 'utm_source=x&utm_medium=ads&utm_campaign=' + encodeURIComponent(ad));
+            a.setAttribute('data-ad', ad);
+          });
+          document.documentElement.setAttribute('data-ad-source', ad);
+        }
+      } catch (e) { /* silent */ }
+    })();
+  </script>
 </body>
 </html>
