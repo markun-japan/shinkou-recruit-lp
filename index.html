@@ -665,6 +665,29 @@
       object-fit: cover;
       transition: transform 0.6s ease;
     }
+    .photo.room-shot,
+    .photo.building-shot,
+    .photo.photo-big.room-shot {
+      min-height: 0;
+      background: #1a140d;
+      line-height: 0;
+    }
+    .living-grid > .photo.building-shot {
+      grid-column: 1 / -1;
+    }
+    .photo.room-shot img,
+    .photo.building-shot img {
+      position: static;
+      inset: auto;
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: unset;
+    }
+    .photo.room-shot::after,
+    .photo.building-shot::after {
+      background: linear-gradient(180deg, rgba(0,0,0,0) 60%, rgba(0,0,0,0.55) 100%);
+    }
     .photo:hover img { transform: scale(1.04); }
     .photo::after {
       content: "";
@@ -698,6 +721,7 @@
       backdrop-filter: blur(6px);
     }
     .photo-big { grid-row: 1 / span 2; min-height: 540px; }
+    .photo-big.room-shot { min-height: 0; }
     .living-note {
       grid-column: 1 / -1;
       margin-top: 8px;
@@ -1143,6 +1167,7 @@
       .reasons { grid-template-columns: 1fr; }
       .living-grid { grid-template-columns: 1fr 1fr; }
       .photo-big { grid-row: auto; min-height: 320px; }
+      .photo-big.room-shot { min-height: 0; }
       .living-note { grid-template-columns: 1fr; }
       .final { padding: 40px 28px; }
     }
@@ -1441,7 +1466,7 @@
       </p>
     </div>
     <div class="living-grid">
-      <figure class="photo photo-big reveal">
+      <figure class="photo photo-big room-shot reveal">
         <img src="assets/room.jpg" alt="個室寮の室内" loading="lazy" />
         <div class="cap">
           <strong>家具家電完備の個室寮</strong>
@@ -1460,6 +1485,13 @@
         <div class="cap">
           <strong>毎日の食事つき</strong>
           <em>MEAL</em>
+        </div>
+      </figure>
+      <figure class="photo building-shot reveal">
+        <img src="assets/building.jpg" alt="新滉建設 本社外観" loading="lazy" />
+        <div class="cap">
+          <strong>新滉建設 本社外観</strong>
+          <em>HQ</em>
         </div>
       </figure>
 
